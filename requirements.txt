@@ -1,0 +1,21 @@
+# Data Manipulation & Math
+pandas
+numpy
+joblib
+fastparquet
+
+# Machine Learning & Baselines
+scikit-learn
+
+# Deep Learning (PyTorch)
+torch
+torchvision
+torchaudio
+
+# Visualization & Analysis
+matplotlib
+seaborn
+notebook
+
+# Utilities
+tqdm
